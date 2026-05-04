@@ -1,0 +1,37 @@
+[16:18:20] START  real_FI_ill_compas_lgbm
+[17:18:47] OK     real_FI_ill_compas_lgbm (3627s)
+[17:18:47] START  real_DT_ill_compas_lgbm
+[20:55:54] OK     real_DT_ill_compas_lgbm (13027s)
+[20:55:54] START  real_FI_base_compas_lgbm
+[21:01:22] OK     real_FI_base_compas_lgbm (328s)
+[21:01:22] START  real_DT_base_compas_lgbm
+[21:01:24] FAIL   real_DT_base_compas_lgbm (2s) — see ../results/_logs/real_DT_base_compas_lgbm.log
+[21:01:24] START  real_FI_ill_breast_lgbm
+[21:04:25] OK     real_FI_ill_breast_lgbm (181s)
+[21:04:25] START  real_DT_ill_breast_lgbm
+[21:19:03] OK     real_DT_ill_breast_lgbm (878s)
+[21:19:03] START  real_FI_base_breast_lgbm
+[21:19:10] OK     real_FI_base_breast_lgbm (7s)
+[21:19:10] START  real_DT_base_breast_lgbm
+[21:19:12] FAIL   real_DT_base_breast_lgbm (2s) — see ../results/_logs/real_DT_base_breast_lgbm.log
+[21:19:12] DONE all scripts
+[21:22:38] START  real_DT_base_compas_lgbm
+[21:22:40] FAIL   real_DT_base_compas_lgbm (2s)
+[21:22:40] START  real_DT_base_breast_lgbm
+[21:22:42] FAIL   real_DT_base_breast_lgbm (2s)
+[21:23:14] START  real_DT_base_compas_lgbm
+[22:19:56] FAIL   real_DT_base_compas_lgbm (3402s)
+[22:19:56] START  real_DT_base_breast_lgbm
+[22:20:55] FAIL   real_DT_base_breast_lgbm (59s)
+[22:21:47] START  real_DT_base_compas_lgbm
+[22:26:26] OK     real_DT_base_compas_lgbm (279s)
+[22:26:26] START  real_DT_base_breast_lgbm
+[22:29:52] OK     real_DT_base_breast_lgbm (206s)
+[22:40:07] START  real_FI_ill_diabetes_lgbm
+[22:46:08] OK     real_FI_ill_diabetes_lgbm (361s)
+[22:46:08] START  real_DT_ill_diabetes_lgbm
+[22:56:03] OK     real_DT_ill_diabetes_lgbm (595s)
+[22:56:03] START  real_FI_base_diabetes_lgbm
+[22:56:11] OK     real_FI_base_diabetes_lgbm (8s)
+[22:56:11] START  real_DT_base_diabetes_lgbm
+[22:58:04] OK     real_DT_base_diabetes_lgbm (113s)

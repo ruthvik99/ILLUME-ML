@@ -1,0 +1,6 @@
+Per-instance explanation time on compas/lgbm (n=50)
+method       per-instance (ms)    speedup vs LIME   
+--------------------------------------------------
+ILLUME-LR    0.43                 29.7              x
+LIME         12.91                1.0               x
+SHAP         0.02                 680.9             x
